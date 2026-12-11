@@ -1,13 +1,13 @@
 module src.agwa.name/webdavd
 
-go 1.25.0
+go 1.26.0
 
 require (
-	golang.org/x/net v0.57.0
-	src.agwa.name/go-listener v0.7.2
+	golang.org/x/net v0.64.0
+	src.agwa.name/go-listener v0.7.3
 )
 
 require (
-	golang.org/x/crypto v0.54.0 // indirect
-	golang.org/x/text v0.40.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
